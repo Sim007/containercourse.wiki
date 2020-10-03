@@ -30,7 +30,8 @@ List docker all containers
 docker docker container ls -a
 ```
 shorthand: docker ps -a
-List docker images <name> (Linux)
+
+List docker container <name> (Linux)
 ```
 docker container ls | grep <name>
 ```
@@ -42,4 +43,13 @@ Delete image by name
 ```
 docker image rm <name>
 ```
-
+## Delete more
+```
+Docker image prune
+```
+```
+Docker container prune
+```
+```
+Docker prune -f
+```
