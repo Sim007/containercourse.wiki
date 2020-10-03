@@ -51,5 +51,5 @@ docker image prune
 docker container prune
 ```
 ```
-docker prune -f
+docker system prune -f
 ```
