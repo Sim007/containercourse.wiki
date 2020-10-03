@@ -45,11 +45,11 @@ docker image rm <name>
 ```
 ## Delete more
 ```
-Docker image prune
+docker image prune
 ```
 ```
-Docker container prune
+docker container prune
 ```
 ```
-Docker prune -f
+docker prune -f
 ```
