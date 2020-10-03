@@ -6,7 +6,7 @@ docker version
 ```
 Check if the docker engine client and docker engine server are running
 
-Can we run containers?
+## Can we run containers?
 ```
 docker container run hello-world
 ```
