@@ -4,7 +4,7 @@ A simple workflow is build-(share)-run
 ### Sources for staticws
 The needed sources are on github.
 
-Clone staticws repo or copy the zip
+Clone staticws repo or download a zip file
 ```
 git clone https://github.com/Sim007/staticws.git
 ```
