@@ -1,0 +1,13 @@
+###Environment
+You can play with docker for 3 hours on site on internet.
+You need a Docker account for this.
+This docker account you can also use for DockerHub
+
+Open browser and goto
+```
+https://labs.play-with-docker.com/
+```
+Push the start button
+Add a instance in the left plane.
+It will start a terminal where you use play with Docker
+
