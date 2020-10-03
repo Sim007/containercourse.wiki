@@ -1,4 +1,12 @@
-###Environment
+## Create an account for the Docker
+With this free account you can use Docker Hub, Play with Docker and Play with Kubernetes
+
+In webbrowser open:
+[https://hub.docker.com/signup](https://hub.docker.com/signup)
+
+
+
+## Environment
 You can play with docker for 3 hours on site on internet.
 You need a Docker account for this.
 This docker account you can also use for DockerHub
