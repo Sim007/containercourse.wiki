@@ -1,5 +1,5 @@
 ## Simple Docker workflow on Docker (play-with-docker)
-A simple workflow is build-share-run
+A simple workflow is build-(share)-run
 
 ### Sources for staticws
 The needed sources are on github.
@@ -15,7 +15,11 @@ Goto the source directory
 docker image build -t mystaticws .
 ```
 ### run container
-### build the container image
 ```
 docker container run --name mystaticws -d -p4200:80 mystaticws
+```
+It is very easy to run another container, try:
+
+```
+docker container run --name mystaticws1 -d -p4201:80 mystaticws
 ```
