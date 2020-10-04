@@ -1,0 +1,4 @@
+yaml
+kubectl apply -f
+
+ 
