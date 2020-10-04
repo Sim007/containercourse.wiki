@@ -60,13 +60,20 @@ kubectl get pods
 ```
 What do you see? perhaps over 1 minute?  
 
-You can not delete a pod this way because you gave k8s a declarative deployment yaml.
-
-If want to change a number of pods you have to change the deployment yaml.
+You can not delete a pod this way because you gave k8s a declarative deployment yaml. If want to change a number of pods you have to change the deployment yaml.
 
 If you want delete all pods than you can delete the deployment!  
+### Delete a deployment
+Check the name of the deployment:
 ```
-kubectl delete deployment staticws
+kubectl get deployments
+```
+```
+kubectl delete deployment staticws-deployment
+```
+Check the pods:
+```
+kubectl get pods
 ```
 
 Here you can find a cheatsheet
