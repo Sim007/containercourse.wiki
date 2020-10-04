@@ -35,7 +35,8 @@ kubectl get nodes
 ```
 kubectl describe nodes
 ```
-Deploy an example from yaml from github:
+### A deployment
+Deploy an example from a deployment yaml from github:
 ```
 kubectl apply -f https://raw.githubusercontent.com/Sim007/staticws/master/Staticws.yaml
 
@@ -47,6 +48,7 @@ Check how many pods there are:
 ```
 kubectl get pods
 ```
+### Delete a pod
 Suppose you want to delete a pod. You know the command kubectl delete pod:
 ```
 kubectl delete pod <name>
