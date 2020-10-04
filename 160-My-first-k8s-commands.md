@@ -35,5 +35,34 @@ kubectl get nodes
 ```
 kubectl describe nodes
 ```
+Deploy an example from yaml from github:
+```
+kubectl apply -f https://raw.githubusercontent.com/Sim007/staticws/master/Staticws.yaml
 
+Check your deployment
+```
+kubectl describe deployment staticws
+```
+Check how many pods there are:
+```
+kubectl get pods
+```
+Suppose you want to delete a pod. You know the command kubectl delete pod:
+```
+kubectl delete pod <name>
+```
+Check the pods:
+```
+kubectl get pods
+```
+What do you see? perhaps over 1 minute?  
+
+You can not delete a pod this way because you gave k8s a declarative deployment yaml.
+
+If want to change a number of pods you have to change the deployment yaml.
+
+If you want delete all pods than you can delete the deployment!
+```
+kubectl delete deployment staticws
+```
 
