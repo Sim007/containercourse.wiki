@@ -2,11 +2,12 @@
 
 Open a docker CLI. 
 
-For showing the container basic operation we will use a small Linux container called alpine. We will run command ‘ls’ in the container. To run a container to execute ls command in the container from a container image named alpine, give:  
+For showing the container basic operation we will use a small Linux container called alpine. We will run command ‘ls’ in the container. 
+To run a container to execute "ls -l" command in the container, from a container image named alpine, give:  
 ```
 docker container run alpine ls -l 
 ```
-You will see the directory listing from the container. After the ls command is executed the container will stop. 
+You will see the directory listing from the container. After the ls -l command is executed the container will stop. 
 
 If you want to see all running containers you can list them: 
 ```
