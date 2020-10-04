@@ -5,7 +5,7 @@ Focus on
 - ACI (Azure Container Instatance)
 
 ## Portal or Azure CLI (laptop or Cloudshell)
-[https://portal.azure.com/#home](https://portal.azure.com/#home)
+[https://portal.azure.com/#home](https://portal.azure.com/#home)  
 [https://shell.azure.com/](https://shell.azure.com/)
 ```
 az --help
