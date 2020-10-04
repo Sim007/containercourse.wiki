@@ -39,6 +39,7 @@ kubectl describe nodes
 Deploy an example from a deployment yaml from github:
 ```
 kubectl apply -f https://raw.githubusercontent.com/Sim007/staticws/master/Staticws.yaml
+```
 
 Check your deployment
 ```
