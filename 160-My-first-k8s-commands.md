@@ -60,18 +60,19 @@ Description of the nodes
 ```
 kubectl describe nodes
 ```
+
 ### A deployment
 Deploy an example from a deployment yaml from github:
 ```
 kubectl apply -f https://raw.githubusercontent.com/Sim007/staticws/master/Staticws.yaml
 ```
-
 Check your deployment
 ```
 kubectl describe deployment staticws
 ```
 Check how many pods there are:
 ```
+
 kubectl get pods
 ```
 Description of a pod
