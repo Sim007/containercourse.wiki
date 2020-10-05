@@ -13,6 +13,7 @@ kubeadm init --apiserver-advertise-address $(hostname -i) --pod-network-cidr 10.
 This can take several minutes
 ```
 kubectl apply -f https://raw.githubusercontent.com/cloudnativelabs/kube-router/master/daemonset/kubeadm-kuberouter.yaml
+```
 
 ## My first k8s steps
 Which version?
@@ -27,6 +28,10 @@ If not the correct cluster
 ```
 kubectl config get-contexts
 kubectl config use-context <my-cluster-name>
+```
+Which namespace?
+```
+kubctl get namespaces
 ```
 If not correct namespace
 ```
