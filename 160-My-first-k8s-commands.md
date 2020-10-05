@@ -71,7 +71,6 @@ kubectl describe deployment staticws
 ```
 Check how many pods there are:
 ```
-
 kubectl get pods
 ```
 Description of a pod
