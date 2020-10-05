@@ -18,8 +18,18 @@ kubectl apply -f https://raw.githubusercontent.com/cloudnativelabs/kube-router/m
 ## My first k8s steps
 Which version?
 ```
+
+### Getting help
+```
+kubectl help
+```
+Get more help 
+``` 
+kubectl get --help
+```
 kubectl version
 ```
+### k8s cluster and namespece
 Which cluster?
 ```
 kubectl config current-context
@@ -39,14 +49,7 @@ kubectl get namespaces
 kubectl config set-context --current --namespace=<namespace>
 ```
 
-### Getting help
-```
-kubectl help
-```
-Get more help 
-``` 
-kubectl get --help
-```
+
 ### k8s nodes
 How many nodes to we have and what version (1 node)
 ```
