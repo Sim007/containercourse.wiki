@@ -71,6 +71,9 @@ Check how many pods there are:
 ```
 kubectl get pods
 ```
+```
+kubectl describe pod <podname>
+```
 ### Delete a pod
 Suppose you want to delete a pod. You know the command kubectl delete pod:
 ```
