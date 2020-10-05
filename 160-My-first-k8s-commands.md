@@ -14,13 +14,30 @@ This can take several minutes
 ```
 kubectl apply -f https://raw.githubusercontent.com/cloudnativelabs/kube-router/master/daemonset/kubeadm-kuberouter.yaml
 ```
+kubectl config current-context
+```
+If not the correct cluster
+```
+kubectl config get-contexts
+kubectl config use-context <my-cluster-name>
+```
+If not correct namespace
+```
+kubectl get namespaces
+kubectl config set-context --current --namespace=<namespace>
+
+
 
 ## My first k8s steps
-Which version
+Which version?
 ```
 kubectl version
 ```
-Getting help
+Which cluster?
+```
+
+```
+### Getting help
 ```
 kubectl help
 ```
