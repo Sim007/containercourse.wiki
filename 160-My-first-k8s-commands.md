@@ -39,7 +39,6 @@ kubectl get namespaces
 kubectl config set-context --current --namespace=<namespace>
 ```
 
-```
 ### Getting help
 ```
 kubectl help
