@@ -51,7 +51,6 @@ kubectl config set-context --current --namespace=<namespace>
 
 
 ### k8s nodes
-```
 How many nodes to we have and what version (1 node)
 ```
 kubectl get nodes
