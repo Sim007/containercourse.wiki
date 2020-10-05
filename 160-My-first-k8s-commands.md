@@ -43,7 +43,7 @@ How many nodes to we have and what version (1 node)
 ```
 kubectl get nodes
 ```
-Description of the pod
+Description of the nodes
 ```
 kubectl describe nodes
 ```
@@ -72,6 +72,7 @@ Check how many pods there are:
 ```
 kubectl get pods
 ```
+Description of a pod
 ```
 kubectl describe pod <podname>
 ```
