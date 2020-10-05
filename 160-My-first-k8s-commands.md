@@ -39,6 +39,15 @@ kubectl get namespaces
 kubectl config set-context --current --namespace=<namespace>
 ```
 
+How many nodes to we have and what version (1 node)
+```
+kubectl get nodes
+```
+```
+kubectl describe nodes
+```
+
+
 ### Getting help
 ```
 kubectl help
@@ -47,13 +56,7 @@ Get more help
 ``` 
 kubectl get --help
 ```
-How many nodes to we have and what version (1 node)
-```
-kubectl get nodes
-```
-```
-kubectl describe nodes
-```
+
 ### A deployment
 Deploy an example from a deployment yaml from github:
 ```
