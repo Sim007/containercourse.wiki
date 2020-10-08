@@ -2,7 +2,7 @@
 Focus on
 - ACR (Azure Container Registry)
 - AKS (Azure Kubernetes Service)
-- ACI (Azure Container Instatance)
+- ACI (Azure Container Instance)
 
 ## Portal or Azure CLI (laptop or Cloudshell)
 [https://portal.azure.com/#home](https://portal.azure.com/#home)    
