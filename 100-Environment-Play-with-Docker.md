@@ -7,7 +7,7 @@ In webbrowser open:
 
 
 ## Environment
-You can play with docker for 3 hours on site on internet.
+You can play with docker for 4 hours on site on internet.
 You need a Docker account for this.
 This docker account you can also use for DockerHub
 
