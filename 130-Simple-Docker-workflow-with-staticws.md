@@ -9,7 +9,9 @@ Clone staticws repo or download a zip file
 git clone https://github.com/Sim007/staticws.git
 ```
 Goto the source directory
-
+```
+cd staticws/
+```
 ### build the container image
 ```
 docker image build -t mystaticws .
