@@ -33,7 +33,6 @@ docker container run -it --name my-postgres -e POSTGRES_PASSWORD=secret01 -d pos
 You in the PostgreSQL container, connect to your database with psql
 ```
 psql -h localhost -U postgres
-
 ```
 Now you can perform psql and SQL queries to the database server
 ```
