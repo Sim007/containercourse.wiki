@@ -18,7 +18,7 @@ Open in browser with [http://localhost:9000](http://localhost:9000)
 Provide a password for the container, click create user and select local.  
 Now you can browse around.   
 
-An more advanced start can be start can be:
+An more advanced start Docker command can be:
 ```
 docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
 ```
