@@ -17,10 +17,12 @@ Bonus: Dockerize an Angular 8 app (https://github.com/Sim007/vbangularindocker)
 Dockerfile is a text file which Docker uses to make a container image. Each line is a layer in the container image. Keep in mind that a layer is only stored once. You can see the file as a receipt or blueprint. Default it is named Dockerfile. 
 
 A Dockerfile for a static website can be: 
+```
 
 FROM nginx:stable-alpine 
 
 COPY index.html *.png /usr/share/nginx/html/ 
+```
 
 With the FROM command we install a webserver named nginx above alpine. We call such image a base image. The base image is used to put your application on top. In this case the base image is build and maintained by nginx inc (official image). 
 
@@ -52,10 +54,11 @@ Goto directory staticws or clone the repo https://github.com/Sim007/staticws
  
 
 Build the container with your own Dockerfile named myDockerfile. 
-
+```
 FROM nginx:stable-alpine 
 
 COPY index.html *.png /usr/share/nginx/html/ 
+```
 
 Build it with 
 ```
