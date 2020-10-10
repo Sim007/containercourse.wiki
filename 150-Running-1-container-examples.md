@@ -41,7 +41,7 @@ help
 \l
 
 ```
-With exit you can leave psql.  
+With \q you can leave psql.  
 And with exit you can exit the conatiner.  
 
 
