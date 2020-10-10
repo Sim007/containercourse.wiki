@@ -31,6 +31,6 @@ Start container with:
 ```
 docker run -d -p 9080:80 docker/getting-started
 ```
-Open site with: [http://localhost:9080](http://localhost:9080)
+Open site with: [http://localhost:9080](http://localhost:9080)  
 See github: [https://github.com/docker/getting-started](https://github.com/docker/getting-started)
 
