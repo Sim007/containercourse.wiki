@@ -24,6 +24,7 @@ We have also used the following official image:
 For official images the security scanning per tag is on. 
 See [https://hub.docker.com/r/library/alpine/tags/ ](https://hub.docker.com/r/library/alpine/tags/ ) 
 
+## Pull Push and tag
 You can pull a hello-world docker image: 
 ```
 docker pull hello-world 
