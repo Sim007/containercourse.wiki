@@ -119,19 +119,19 @@ Angular Application
 
 In this part we will dockerize an Angular app. 
 
-For development 
+1) For development 
 
-For production with multistage 
+2) For production with multistage 
 
  
 
 Goals of this part are: 
 
-How to build a DockerFile 
+- How to build a DockerFile 
 
-How to build a container image 
+- How to build a container image 
 
-How to run a container 
+- How to run a container 
 
 We will use an example app of Angular 8 to show this. 
 
