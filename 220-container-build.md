@@ -2,11 +2,9 @@
 
 In this part the following DIY parts:   
 
-Dockerize staticws (as shown in demo)   
+1) Dockerize staticws (as shown in demo)   
 
-Dockerize aspnet Dockerize staticws (as shown in demo) 
-
- 
+2) Dockerize aspnet Dockerize staticws
 
 Bonus: Dockerize an Angular 8 app (https://github.com/Sim007/vbangularindocker) 
 
@@ -14,7 +12,7 @@ Development
 
 Production 
 
-Staticws 
+## Build Staticws 
 
 Dockerfile is a text file which Docker uses to make a container image. Each line is a layer in the container image. Keep in mind that a layer is only stored once. You can see the file as a receipt or blueprint. Default it is named Dockerfile. 
 
