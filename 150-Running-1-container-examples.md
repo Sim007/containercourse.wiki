@@ -1,20 +1,28 @@
 ## Example asp app
 
+The examples are given to showcase how easy it is to start a docker container from public container images.  
+  
+
 ```
 docker run -it --rm -p 8000:80 --name myaspsite sim007/aspnetappdemo 
 ```
 Open with: 
 
-## Portainer
-
-
-## PostgreSQL (Docker UI)
-Start container with:
+## Portainer (Docker UI)
+Portainer-ce is open source UI for Docker.   
+Start a container with:
 ```
-docker run -d -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
+docker run -d -p 9000:9000 --name=portainer -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer-ce
 ```
 Open in browser with [http://localhost:9000](http://localhost:9000)
+Provide a password for the container version and login and you can browse around  
 
+An more advanced start can be start can be:
+```
+docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
+```
+
+## PostgreSQL 
 
 ## Docker 101 course in a container
 This is 101 course in a container  
