@@ -42,8 +42,17 @@ help
 
 ```
 With \q you can leave psql.  
-And with exit you can exit the conatiner.  
+And with exit you can exit the container.
 
+### pgadmin (not tested)
+```
+docker container run -p 9082:80 -e 'PGADMIN_DEFAULT_EMAIL=user@domain.local' -e'PGADMIN_DEFAULT_PASSWORD=SuperSecret' --name dev-pgadmin  dpage/pgadmin4
+```
+We have to connect to PostGreSQL server. To know the IP adress you can use:
+```
+docker inspect dev-postgres -f "{{json .NetworkSettings.Networks }}"
+```
+The IP you can use to connect.  
 
 ## Docker 101 course in a container
 This is 101 course in a container  
