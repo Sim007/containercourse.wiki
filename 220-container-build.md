@@ -11,16 +11,14 @@ Bonus: Dockerize an Angular 8 app (https://github.com/Sim007/vbangularindocker)
 - Development 
 
 - Production 
-
+  
 ## Build Staticws 
-
+  
 Dockerfile is a text file which Docker uses to make a container image. Each line is a layer in the container image. Keep in mind that a layer is only stored once. You can see the file as a receipt or blueprint. Default it is named Dockerfile. 
 
 A Dockerfile for a static website can be: 
 ```
-
 FROM nginx:stable-alpine 
-
 COPY index.html *.png /usr/share/nginx/html/ 
 ```
 
@@ -30,28 +28,23 @@ Gitrepo: [https://ghithub.com/nginxinc/docker-nginx](https://ghithub.com/nginxin
 
 DockerHub: [https://hub.docker.com/_/nginx/](https://hub.docker.com/_/nginx/)  
 
-
 The next command is the copy command: copy the static files to the correct directory for nginx. 
 
 Best practice is to have the Dockerfile in your source directory. So the copy command is reproducible. 
 
 It is also possible to start with nothing, so-called scratch. You have to build it all by yourself. 
 
- 
 
 To build an image from a Dockerfile give the command docker image build: 
 ```
 docker image build -t <repo>/<name>:tag . 
 ```
  
-
 You give a name to your container image with -t option. Don’t forget the dot at the end (.)! It is used to specify the build directory. 
 
 You can also use another name for the Dockerfile. You can specify this by starting with -f. 
 
 Goto directory staticws or clone the repo https://github.com/Sim007/staticws  
-
- 
 
 Build the container with your own Dockerfile named myDockerfile. 
 ```
