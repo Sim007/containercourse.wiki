@@ -23,7 +23,28 @@ An more advanced start Docker command can be:
 docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
 ```
 
-## PostgreSQL 
+## PostgreSQL
+In this example is showing how get PostgreSQL data based on alpine.  
+
+Start the container with:
+```
+docker container run -it --name my-postgres -e POSTGRES_PASSWORD=secret01 -d postgres:alpine sh
+```
+You in the PostgreSQL container, connect to your database with psql
+```
+psql -h localhost -U postgres
+
+```
+Now you can perform psql and SQL queries to the database server
+```
+help
+
+\l
+
+```
+With exit you can leave psql.  
+And with exit you can exit the conatiner.  
+
 
 ## Docker 101 course in a container
 This is 101 course in a container  
