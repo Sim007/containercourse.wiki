@@ -10,13 +10,13 @@ Open with:
 
 ## PostgreSQL
 
-## Docker 101 container
+## Docker 101 course in a container
 This is 101 course in a container  
-Note: port 9080 is chosen by example. In documentation the server port is 80.
+Note: port 9080 is chosen by example. In documentation the server port is 80.  
 Start container with:
 ```
 docker run -d -p 9080:80 docker/getting-started
 ```
-Goto [http://localhost:9080](http://localhost:9080)
+Open site with: [http://localhost:9080](http://localhost:9080)
 See github: [https://github.com/docker/getting-started](https://github.com/docker/getting-started)
 
