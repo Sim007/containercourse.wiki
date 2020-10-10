@@ -45,7 +45,7 @@ Push the image to your repo on DockerHub
 docker push <repo>/mystaticws:v1.0.0 
 ```
 
-### Run with DockerHib container image name
+### Run with DockerHub container image name
 ```
 docker container run -d -p 4200:80 <repo>/mystaticws:v1.0.0 
 ```
@@ -63,7 +63,6 @@ There is a button to show the website
 
 ### Run a staticws container of your colleague 
 Ask the repo name of your colleague. 
-```
 Check the repo of your colleague on the Docker Hub. For example: 
 https://hub.docker.com/r/sim007/staticws 
 
@@ -75,14 +74,12 @@ Remember that a port on your DockerHost is unique!
 Check the website with: 
 http://localhost:<port> 
 
-
-
 Make another change 
 
 Make another change and follow the above steps to bake a new version of the container image. Decide if you want to use a new version tag. 
 Difficult? Repetitive? Automate it! This is a kind of manual CI/CD pipeline. 
 
-##Bonus another way 
+## Bonus another way 
 Another way to change (html page) 
 You can change the static html on your laptop and copy the file into the container.  
 It‘s not a recommended way of working but it is good to understand that there are files in the container and files on your W10 system. 
