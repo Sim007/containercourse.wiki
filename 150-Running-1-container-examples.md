@@ -28,13 +28,17 @@ In this example is showing how get PostgreSQL data based on alpine.
 
 Start the container with:
 ```
-docker container run -it --name my-postgres -e POSTGRES_PASSWORD=secret01 -d postgres:alpine sh
+docker container run -d --name my-postgres -e POSTGRES_PASSWORD=secret01 postgres:alpine
 ```
-You in the PostgreSQL container, connect to your database with psql
+You in the PostgreSQL container
+```
+docker container exec -it  my-postgres sh
+```
+Connect to your database with psql
 ```
 psql -h localhost -U postgres
 ```
-Now you can perform psql and SQL queries to the database server
+Now you can perform psql commands and SQL queries to the database server
 ```
 help
 
@@ -44,7 +48,7 @@ help
 With \q you can leave psql.  
 And with exit you can exit the container.
 
-### pgadmin (not tested)
+### pgadmin (WIP)
 ```
 docker container run -p 9082:80 -e 'PGADMIN_DEFAULT_EMAIL=user@domain.local' -e'PGADMIN_DEFAULT_PASSWORD=SuperSecret' --name dev-pgadmin  dpage/pgadmin4
 ```
