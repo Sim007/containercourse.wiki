@@ -14,8 +14,9 @@ Start a container with:
 ```
 docker run -d -p 9000:9000 --name=portainer -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer-ce
 ```
-Open in browser with [http://localhost:9000](http://localhost:9000)
-Provide a password for the container version and login and you can browse around  
+Open in browser with [http://localhost:9000](http://localhost:9000)  
+Provide a password for the container, click create user and select local.  
+Now you can browse around.   
 
 An more advanced start can be start can be:
 ```
