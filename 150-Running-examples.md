@@ -8,7 +8,13 @@ Open with:
 ## Portainer
 
 
-## PostgreSQL
+## PostgreSQL (Docker UI)
+Start container with:
+```
+docker run -d -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
+```
+Open in browser with [http://localhost:9000](http://localhost:9000)
+
 
 ## Docker 101 course in a container
 This is 101 course in a container  
