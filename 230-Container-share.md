@@ -1,4 +1,4 @@
-# Container Registry
+## Container Registry
 In this part we learn what a registry is and which commands there are. 
 Docker will default search in the DockerHub for images. 
 
