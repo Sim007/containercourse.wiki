@@ -38,7 +38,7 @@ kubectl config use-context <my-cluster-name>
 ```
 Which namespace?
 ```
-kubctl get namespaces
+kubectl get namespaces
 ```
 If not correct namespace
 ```
