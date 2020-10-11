@@ -36,9 +36,13 @@ If not the correct cluster
 kubectl config get-contexts
 kubectl config use-context <my-cluster-name>
 ```
-Which namespace?
+Which namespaces?
 ```
 kubectl get namespaces
+```
+Which namespace?
+```
+kubectl config view --minify | grep namespace:
 ```
 If not correct namespace
 ```
