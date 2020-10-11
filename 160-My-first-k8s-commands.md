@@ -5,6 +5,7 @@
 Goto
 - URL: [https://labs.play-with-k8s.com/](https://labs.play-with-k8s.com/)
 - Start new instance
+- Give alt-enter for full screen
 ```
 kubeadm init --apiserver-advertise-address $(hostname -i) --pod-network-cidr 10.5.0.0/16
 ```
