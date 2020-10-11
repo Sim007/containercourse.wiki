@@ -1,5 +1,3 @@
-## Environment
-
 ### Prerequisites
 - Internet + browser
 - Docker account
@@ -14,11 +12,11 @@ This can take several minutes
 ```
 kubectl apply -f https://raw.githubusercontent.com/cloudnativelabs/kube-router/master/daemonset/kubeadm-kuberouter.yaml
 ```
-
 ## My first k8s steps
 Which version?
 ```
-
+kubectl version
+```
 ### Getting help
 ```
 kubectl help
@@ -27,9 +25,7 @@ Get more help
 ``` 
 kubectl get --help
 ```
-kubectl version
-```
-### k8s cluster and namespece
+### k8s cluster and namespace
 Which cluster?
 ```
 kubectl config current-context
@@ -48,8 +44,6 @@ If not correct namespace
 kubectl get namespaces
 kubectl config set-context --current --namespace=<namespace>
 ```
-
-
 ### k8s nodes
 How many nodes to we have and what version (1 node)
 ```
