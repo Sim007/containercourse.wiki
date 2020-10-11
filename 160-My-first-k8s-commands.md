@@ -68,6 +68,14 @@ Check how many pods there are:
 ```
 kubectl get pods
 ```
+With more information
+```
+kubectl get pods -o wide
+```
+With the labels
+```
+kubectl get pods --show-labels
+```
 Description of a pod
 ```
 kubectl describe pod <podname>
