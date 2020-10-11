@@ -73,3 +73,29 @@ docker run -d -p 9080:80 docker/getting-started
 Open site with: [http://localhost:9080](http://localhost:9080)  
 See github: [https://github.com/docker/getting-started](https://github.com/docker/getting-started)
 
+## Linux distribution base container images
+If you want to have several. You can use.
+
+### Alpine
+https://hub.docker.com/_/alpine  
+```
+docker container run -it alpine
+```
+
+### Debian
+https://hub.docker.com/_/debian 
+```
+docker container run -it debian bash
+```
+
+### Ubuntu
+https://hub.docker.com/_/ubuntu
+```
+docker container run -it ubuntu bash
+```
+
+### Ubuntu
+https://hub.docker.com/_/centos
+```
+docker container run -it centos bash
+```
