@@ -23,10 +23,6 @@ To generate this message, Docker took the following steps:
 
 
 ## Need help?
-Docker engine version
-```
-docker --version
-```
 
 Which Docker commands are there?
 ```
