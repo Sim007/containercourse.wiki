@@ -17,5 +17,9 @@ Open browser and goto
 
 Push the start button
 Add a instance in the left plane.
-It will start a terminal where you use play with Docker
+It will start a terminal where you use play with Docker  
+
+Tip: 
+- with alt-enter toggle to full screen
+- in options you 
 
