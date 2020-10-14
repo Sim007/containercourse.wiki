@@ -72,6 +72,8 @@ Check how many pods there are:
 ```
 kubectl get pods
 ```
+Note: in play-with-k8s the pods get status pending! - because the cluster is not configured correctly.  
+
 With more information
 ```
 kubectl get pods -o wide
