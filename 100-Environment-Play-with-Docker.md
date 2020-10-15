@@ -21,5 +21,5 @@ It will start a terminal where you use play with Docker
 
 Tip: 
 - with alt-enter toggle to full screen
-- in options you 
+- in options you can enlarge the font
 
