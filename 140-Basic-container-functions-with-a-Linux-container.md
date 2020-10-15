@@ -25,7 +25,7 @@ docker container start <container name> OR <container-id>
 ```
 You can delete a stopped container with: 
 ```
-docker container rm <container name> OR <container-id> 
+docker container rm <container name> OR <container-id> -a
 ```
 Here is an example with command ping 8.8.8.8. This container will run forever until you stop it. 
 You can also name your alpine container: 
