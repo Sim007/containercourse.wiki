@@ -81,13 +81,13 @@ Make another change
 Make another change and follow the above steps to bake a new version of the container image. Decide if you want to use a new version tag. 
 Difficult? Repetitive? Automate it! This is a kind of manual CI/CD pipeline. 
 
-## Maintenance
+## Maintenance - go in the container
 Sometimes you want to go in the container
 You can do this with:
 ```
 docker exec -it mystaticws sh
 ```
-You get a linux prompt
+You get a linux prompt  
 With exit you can exit from the container
 
 ## Bonus another way 
