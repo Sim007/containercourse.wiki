@@ -1,8 +1,8 @@
 # Dockerfile and multistage build 
 
-In this part the following DIY parts:   
+In this part the following parts:   
 
-1) Dockerize staticws (as shown in demo)   
+1) Dockerize staticws   
 2) Dockerize aspnet Dockerize staticws  
 3) Bonus: Dockerize an Angular 8 app (https://github.com/Sim007/vbangularindocker) 
 - Development 
@@ -20,7 +20,7 @@ COPY index.html *.png /usr/share/nginx/html/
 
 With the FROM command we install a webserver named nginx above alpine. We call such image a base image. The base image is used to put your application on top. In this case the base image is build and maintained by nginx inc (official image). 
 
-- Gitrepo: [https://ghithub.com/nginxinc/docker-nginx](https://ghithub.com/nginxinc/docker-nginx)  
+- Gitrepo: [https://github.com/nginxinc/docker-nginx](https://github.com/nginxinc/docker-nginx)  
 - DockerHub: [https://hub.docker.com/_/nginx/](https://hub.docker.com/_/nginx/)  
 
 The next command is the copy command: copy the static files to the correct directory for nginx. 
