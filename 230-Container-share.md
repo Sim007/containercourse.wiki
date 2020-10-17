@@ -78,6 +78,16 @@ e.g. docker search centricms for repo with name centricms.
 
 Note: if you don’t give a <registry name> the default is the DockerHost (docker.io). 
 
+## Demo ACR (azure account needed)
+- overview
+
+
+
+
+
+
+
+
 ### Bonus
 You can also save your image on W10 filesystem with: 
 ```
