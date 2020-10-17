@@ -16,7 +16,7 @@ In this part we will do the following:
 If not already done
 Clone git repo: https://github.com/Sim007/staticws 
 
-##Build 
+## Build 
 Go to directory. 
 Make some changes:  
 1) add an image (png) in the directory
@@ -26,7 +26,7 @@ Build the image with the provided Dockerfile
 ```
 docker image build -t mystaticws . 
 ```
-## Run the container - test
+## Run the container & test the container
 Run a container with: 
 ```
 docker container run -d -p 4200:80 mystaticws 
