@@ -88,7 +88,7 @@ Try something more challenging? Use your own source and run your own aspnet site
 It will run much faster because the base images are already on your machine! 
 
 
-## Angular Application 
+## Bonus: Angular Application 
 
 In this part we will dockerize an Angular app. 
 
