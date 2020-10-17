@@ -47,7 +47,7 @@ Push the image to your repo on DockerHub
 docker push <repo>/mystaticws:v1.0.0 
 ```
 
-### Run with DockerHub container image name
+## Run with DockerHub container image name
 ```
 docker container run -d -p 4200:80 <repo>/mystaticws:v1.0.0 
 ```
@@ -55,7 +55,7 @@ Note that:
 - No Pull
 - Same container image
 
-### Run on play-with-docker 
+## Run on play-with-docker 
 Run the same container in play-with-Docker (https://labs.play-with-docker.com) 
 Login with your Docker user and start a new VM and then start the container:
 ``` 
@@ -63,7 +63,7 @@ docker container run -d -p 4200:80 <repo>/mystaticws:v1.0.0
 ```
 There is a button to show the website
 
-### Run a staticws container of your colleague 
+## Run a staticws container of your colleague 
 Ask the repo name of your colleague. 
 Check the repo of your colleague on the Docker Hub. For example: 
 https://hub.docker.com/r/sim007/staticws 
