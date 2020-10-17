@@ -78,15 +78,20 @@ e.g. docker search centricms for repo with name centricms.
 
 Note: if you don’t give a <registry name> the default is the DockerHost (docker.io). 
 
-## Demo ACR (azure account needed)
+## ACR
+Sometimes you want your own private registry.  
+Private container images on Docker hub is not sufficient
+  
+Show existing ACR
 - overview
-
-
-
-
-
-
-
+- quick start
+- repository
+- access keys
+  
+Note: with Azure AZR CLI you can also start a build process!
+```
+az acr build --help
+```
 
 ### Bonus
 You can also save your image on W10 filesystem with: 
