@@ -5,6 +5,7 @@ In this part we will do following
 2) Service
 3) Case staticws
 4) Deployment of multi pod app 
+5) Demo on AKS (Azure)
 
 ## Prerequisites
 - docker desktop
@@ -48,3 +49,17 @@ See: [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](htt
 
 ## Azure vote application
 [https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough)
+
+
+## Demo on AKS
+Managed kubernetes cluster  
+Pay for IaaS: VM`s, network and storage
+
+Show existing AKS:
+- overview
+  - connect (info om te connecten)
+- kubernetes resources, dashboard, preview
+- Nodepools, verschillende soorten VM´s, scale on VM´s en update k8s nodes
+- Configurations, update k8s management
+- Properties
+- Infrastructure resource group from properties
