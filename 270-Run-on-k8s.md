@@ -1,5 +1,6 @@
 In this part we will do following
 
+0) First k8s commands
 1) Deployment
 2) Service
 3) Case staticws
@@ -8,6 +9,7 @@ In this part we will do following
 ## Prerequisites
 - docker desktop
 - visual code
+
 
 
 ## Deployment
