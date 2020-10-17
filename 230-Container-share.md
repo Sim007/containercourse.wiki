@@ -1,15 +1,14 @@
-## Container Registry
 In this part we learn what a registry is and which commands there are. 
-Docker will default search in the DockerHub for images. 
 
-Open a CLI. 
-You can list your container images on the DockerHub with: 
-```
-docker search <your docker-id> 
-```
+## Docker hub
+Open Docker hub on [https://hub.docker.com/](https://hub.docker.com/)
 
-Browse on https://hub.docker.com/ to your own repo. 
+Login and browse around:
+- your account
+- our organisation
 
+In 2020 it free of use with conditions.
+You can check your subscription on [https://hub.docker.com/billing/plan](https://hub.docker.com/billing/plan)
 
 You can reach the hello-world image on the DockerHub on internet with: 
 [https://hub.docker.com/_/hello-world/](https://hub.docker.com/_/hello-world/)  
@@ -23,6 +22,14 @@ We have also used the following official image:
 
 For official images the security scanning per tag is on. 
 See [https://hub.docker.com/r/library/alpine/tags/ ](https://hub.docker.com/r/library/alpine/tags/ ) 
+
+
+## Container Registry in the Docker CLI
+In Docker CLI you can list your container images on the DockerHub with: 
+```
+docker search <your docker-id> 
+```
+Docker will default search in the DockerHub for images. 
 
 ## Pull Push and tag
 You can pull a hello-world docker image: 
