@@ -10,7 +10,8 @@ In this part we will do following
 - docker desktop
 - visual code
 
-
+## First commands & demo declarative
+Goto [https://github.com/Sim007/containercourse/wiki/160-My-first-k8s-commands](https://github.com/Sim007/containercourse/wiki/160-My-first-k8s-commands)
 
 ## Deployment
 
