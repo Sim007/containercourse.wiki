@@ -12,7 +12,7 @@ In this part we will do the following:
 
 8) Maintenance
 
-## Clone
+## Clone git repo
 If not already done
 Clone git repo: https://github.com/Sim007/staticws 
 
