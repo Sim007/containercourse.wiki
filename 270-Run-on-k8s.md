@@ -10,10 +10,10 @@ In this part we will do following
 - docker desktop
 - visual code
 
-## 0) First commands & demo declarative
+## 1) First commands & demo declarative
 Goto [https://github.com/Sim007/containercourse/wiki/160-My-first-k8s-commands](https://github.com/Sim007/containercourse/wiki/160-My-first-k8s-commands)
 
-## 1) Deployment with nginx pod
+## 2) Deployment with nginx pod
 
 We will use a nginx container.
 We will get container image from the Docker Hub.
@@ -68,7 +68,7 @@ kubectl get pods
   
 See also : [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
-## 2) Deployment and Service with staticws
+## 3) Deployment and Service with staticws
 
 _Case staticws_
 We have seen staticws sample and this part we will explore more about the k8s objects.
