@@ -75,14 +75,33 @@ See also : [https://kubernetes.io/docs/concepts/workloads/controllers/deployment
 We have seen staticws sample and this part we will explore more about the k8s objects.
 yaml: [https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml](https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml)
 
-### Deployment + service in one yaml
+### Deployment + service in 1 yaml
 _Deployment_  
 1) labels
 2) # pods --> replication set
 3) pod 
 _service_
-type LB
+1) type LB
 
+### Deployment + service
+You can deploy the app + service with:
+```
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml
+```
+Check if pods are running:
+```
+kubectl get pods
+```
+You will see that there 10 pods are running.
+You also have service loadbalancer. This object will direct your request to a pod.
+```
+kubectl get service -o wide
+```
+You will see on which port you can open staticws 
+You can open staticws with:
+```
+localhost:<port>
+```
 
 ## Azure vote application
 [https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough)
