@@ -41,19 +41,22 @@ spec:
         - containerPort: 80
 ```
 
+Copy of yaml: [https://github.com/Sim007/containercourse/blob/main/examples/nginx/nginx.yaml](https://github.com/Sim007/containercourse/blob/main/examples/nginx/nginx.yaml)
+  
 See: [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
 ## Service
 
 ## Case staticws
 We have seen staticws sample and this part we will explore more about the k8s objects.
+yaml: [https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml](https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml)
 
-###Deployment yaml
+### Deployment + service in one yaml
+_Deployment_  
 1) labels
 2) # pods --> replication set
 3) pod 
-
-###Service yaml
+_service_
 type LB
 
 
