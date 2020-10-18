@@ -103,8 +103,11 @@ localhost:<port>
 ```
 
 ## 4) Multi application: Azure vote application
-[https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough)
 
+
+Example by:
+[https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough)  
+Start with chapter Run application  
 
 ## 5) Demo on AKS
 Managed kubernetes cluster  
