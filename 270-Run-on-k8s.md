@@ -70,14 +70,14 @@ See also : [https://kubernetes.io/docs/concepts/workloads/controllers/deployment
 
 ## 2) Deployment and Service with staticws
 
-## Case staticws
+_Case staticws_
 We have seen staticws sample and this part we will explore more about the k8s objects.
 yaml: [https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml](https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml)
 
 ### Deployment + service in 1 yaml
 _Deployment_  
 1) labels
-2) # pods --> replication set
+2) x pods --> replication set
 3) pod 
 _service_
 1) type LB
