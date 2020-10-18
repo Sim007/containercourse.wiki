@@ -1,9 +1,8 @@
 In this part we will do following
 
-0) First k8s commands
-1) Deployment
-2) Service
-3) Case staticws
+1) First k8s commands
+2) Deployment with nginx pod
+3) Service with staticws
 4) Deployment of multi pod app 
 5) Demo on AKS (Azure)
 
@@ -11,10 +10,10 @@ In this part we will do following
 - docker desktop
 - visual code
 
-## First commands & demo declarative
+## 0) First commands & demo declarative
 Goto [https://github.com/Sim007/containercourse/wiki/160-My-first-k8s-commands](https://github.com/Sim007/containercourse/wiki/160-My-first-k8s-commands)
 
-## Deployment
+## 1) Deployment with nginx pod
 
 We will use a nginx container.
 We will get container image from the Docker Hub.
@@ -69,7 +68,7 @@ kubectl get pods
   
 See also : [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
-## Service
+## 2) Deployment and Service with staticws
 
 ## Case staticws
 We have seen staticws sample and this part we will explore more about the k8s objects.
@@ -103,11 +102,11 @@ You can open staticws with:
 localhost:<port>
 ```
 
-## Azure vote application
+## 4) Multi application: Azure vote application
 [https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough)
 
 
-## Demo on AKS
+## 5) Demo on AKS
 Managed kubernetes cluster  
 Pay for IaaS: VM`s, network and storage
 
