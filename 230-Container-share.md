@@ -5,9 +5,9 @@ Open Docker hub on [https://hub.docker.com/](https://hub.docker.com/)
 
 Login and browse around:
 - your account
-- our organisation
+- your organisation
 
-In 2020 it free of use with conditions.
+There is free plan with some conditions.
 You can check your subscription on [https://hub.docker.com/billing/plan](https://hub.docker.com/billing/plan)
 
 You can reach the hello-world image on the DockerHub on internet with: 
