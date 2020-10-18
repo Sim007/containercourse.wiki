@@ -31,7 +31,7 @@ docker search <your docker-id>
 ```
 Docker will default search in the DockerHub for images. 
 
-## Pull Push and tag
+## Pull, tag and Push
 You can pull a hello-world docker image: 
 ```
 docker pull hello-world 
