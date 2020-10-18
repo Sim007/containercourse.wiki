@@ -9,6 +9,7 @@ In this part we will do the following:
 5) ship the container image to your repo on DockerHub
 6) run the container with container image name of DockerHub
 7) run your colleague’s container staticws 
+   run on k8s - another workshop
 
 8) Maintenance
 
