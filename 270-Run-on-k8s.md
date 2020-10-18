@@ -104,7 +104,19 @@ localhost:<port>
 
 ## 4) Multi application: Azure vote application
 
-
+Start multi container application with the following yaml:
+```
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/voting-app/votingapp.yaml
+```
+You can see the running pods:
+```
+kubectl get pods -o wide
+```
+You can open the application with:
+```
+http://localhost
+```
+  
 Example by:
 [https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough)  
 Start with chapter Run application  
