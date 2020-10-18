@@ -16,6 +16,11 @@ Goto [https://github.com/Sim007/containercourse/wiki/160-My-first-k8s-commands](
 
 ## Deployment
 
+We will use a nginx container.
+We will get container image from the Docker Hub.
+You can check this on Docker Hub: https://hub.docker.com/_/nginx
+Click on tags to see the versions
+
 Example deployment yaml:
 ```
 apiVersion: apps/v1
@@ -36,14 +41,32 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:1.14.2
+        image: nginx:1.18.0
         ports:
         - containerPort: 80
 ```
 
 Copy of yaml: [https://github.com/Sim007/containercourse/blob/main/examples/nginx/nginx.yaml](https://github.com/Sim007/containercourse/blob/main/examples/nginx/nginx.yaml)
+
+_Deploy version nginx 1.18.0_
+```
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml
+```
+Check if the pods are running:
+```
+kubectl get pods
+```
+Suppose you like to update to new version.
+_Deploy version nginx 1.19.3_
+```
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml-1.19.3
+```
+Check if the pods are running:
+```
+kubectl get pods
+```
   
-See: [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
+See also : [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
 ## Service
 
