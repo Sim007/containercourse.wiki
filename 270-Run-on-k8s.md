@@ -46,6 +46,16 @@ See: [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](htt
 ## Service
 
 ## Case staticws
+We have seen staticws sample and this part we will explore more about the k8s objects.
+
+###Deployment yaml
+1) labels
+2) # pods --> replication set
+3) pod 
+
+###Service yaml
+type LB
+
 
 ## Azure vote application
 [https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough)
