@@ -56,7 +56,8 @@ Check if the pods are running:
 ```
 kubectl get pods
 ```
-Suppose you like to update to new version.
+  
+Suppose you like to update to new version.  
 _Deploy version nginx 1.19.3_
 ```
 kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml-1.19.3
