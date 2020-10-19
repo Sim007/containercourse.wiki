@@ -21,7 +21,13 @@ Docker Desktop can also use Windows containers instead of Linux containers
 
 ### Dashboard
 _Containers/App_  
-CLI (in de container) | stop | restart | 
+CLI (in de container) | stop | restart | delete
+_Images_
+- inspect | pull | push | remove  
+- run
+- remote repository 
+
+
 
 
 
