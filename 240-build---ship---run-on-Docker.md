@@ -16,6 +16,9 @@ In this part we will do the following:
 ## Clone git repo
 If not already done
 Clone git repo: https://github.com/Sim007/staticws 
+```
+git clone https://github.com/Sim007/staticws 
+```
 
 ## Build 
 Go to directory. 
