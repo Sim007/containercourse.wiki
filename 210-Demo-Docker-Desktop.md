@@ -16,7 +16,7 @@ Lights for running Docker and k8s
 _troubleshoot_
 Some troubleshoot options
 
-### SWitch to windows containers
+### Switch to windows containers
 
 ### Dashboard
 _Containers/App_  
