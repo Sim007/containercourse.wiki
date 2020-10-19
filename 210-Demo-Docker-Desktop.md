@@ -13,7 +13,7 @@ _settings_
 - k8s (enable - reset) - if not enable - can you enable it
 Lights for running Docker and k8s
 
-_troubleshoot_
+_troubleshoot_  
 Some troubleshoot options
 
 ### Switch to windows containers
