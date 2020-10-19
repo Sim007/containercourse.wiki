@@ -10,7 +10,7 @@ _settings_
     - file sharing (share on disk)
 - Docker engine
 - Command line
-- k8s (enable - reset)  
+- k8s (enable - reset) - if not enable - can you enable it
 Lights for running Docker and k8s
 
 _troubleshoot_
@@ -21,7 +21,7 @@ Docker Desktop can also use Windows containers instead of Linux containers
 
 ### Dashboard
 _Containers/App_  
-CLI (in de container) | stop | restart | delete
+CLI (in de container) | stop | restart | delete  
 _Images_
 - inspect | pull | push | remove  
 - run
