@@ -17,6 +17,7 @@ _troubleshoot_
 Some troubleshoot options
 
 ### Switch to windows containers
+Docker Desktop can also use Windows containers instead of Linux containers
 
 ### Dashboard
 _Containers/App_  
