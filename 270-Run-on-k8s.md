@@ -118,7 +118,7 @@ kubectl get svc -o wide
 ```
 You can open the application with:
 ```
-http://localhost
+http://<IP>:<poort>
 ```
   
 Example by:
