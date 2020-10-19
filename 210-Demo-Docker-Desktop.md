@@ -5,7 +5,7 @@ There is a whale icoon on the task bar
 ### Options 
 
 ### Settings (Hyper-V)
-_settings _
+_settings_  
 - resources
     - file sharing (share on disk)
 - Docker engine
@@ -19,7 +19,7 @@ Some troubleshoot options
 ### SWitch to windows containers
 
 ### Dashboard
-_Containers/App_
+_Containers/App_  
 CLI (in de container) | stop | restart | 
 
 
