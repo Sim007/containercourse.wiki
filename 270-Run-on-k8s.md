@@ -114,7 +114,7 @@ kubectl get pods -o wide
 ```
 Show IP and port:
 ```
-kubctl get svc -o wide
+kubectl get svc -o wide
 ```
 You can open the application with:
 ```
