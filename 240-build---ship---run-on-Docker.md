@@ -74,7 +74,7 @@ https://hub.docker.com/r/sim007/staticws
 
 Run with: 
 ```
-docker container run -d -p <port>:80 <repo>/mystaticws:<tag> 
+docker container run -d -p <port>:80 --name mystaticws <repo>/mystaticws:<tag> 
 ```
 Remember that a port on your DockerHost is unique! 
 Check the website with: 
