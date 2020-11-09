@@ -1,0 +1,113 @@
+#Demo
+- Docker Desktop
+- Visual Code
+- My first docker command + staticws workflow
+
+
+## Docker Desktop (W10)
+
+There is a whale icoon on the task bar
+
+### Options 
+
+### Settings (Hyper-V)
+_settings_  
+- resources
+    - file sharing (share on disk)
+- Docker engine
+- Command line
+- k8s (enable - reset) - if not enable - can you enable it
+Lights for running Docker and k8s
+
+_troubleshoot_  
+Some troubleshoot options
+
+### Switch to windows containers
+Docker Desktop can also use Windows containers instead of Linux containers
+
+### Dashboard
+_Containers/App_  
+CLI (in de container) | stop | restart | delete  
+_Images_
+- inspect | pull | push | remove  
+- run
+- remote repository 
+
+
+## Visual Code
+You can have Docker and k8s CLI in the terminal plane of VS Code.  
+In VS Code there are extensions for lot a things.  
+Usefull extensions:
+- Docker (Microsoft)
+- Kubernetes (Microsoft)
+
+
+## My first Docker commands
+
+## Docker working?
+
+Which version?
+```
+docker version
+```
+Check if the docker engine client and docker engine server are running
+
+## Can we run containers?
+```
+docker container run hello-world
+```
+You will get output telling that Docker is working well.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+
+## Need help?
+
+Which Docker commands are there?
+```
+docker --help
+```
+
+Which parameters can we give for a docker command
+```
+docker container run --help
+```
+
+## Docker workflow
+
+## Simple Docker workflow on Docker (play-with-docker)
+A simple workflow is build-(share)-run
+
+### Sources for staticws
+The needed sources are on github.
+
+Clone staticws repo or download a zip file
+```
+git clone https://github.com/Sim007/staticws.git
+```
+Goto the source directory
+```
+cd staticws/
+```
+### build the container image
+```
+docker image build -t mystaticws .
+```
+### run container
+```
+docker container run --name mystaticws -d -p4200:80 mystaticws
+```
+It is very easy to run another container, try:
+
+```
+docker container run --name mystaticws1 -d -p4201:80 mystaticws
+```
+
+
