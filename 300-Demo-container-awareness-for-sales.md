@@ -21,7 +21,7 @@ _settings_
 - k8s (enable - reset) - if not enable - can you enable it
 Lights for running Docker and k8s
 
-### Switch to windows containers
+### Switch to windows containers - show!
 Docker Desktop can also use Windows containers instead of Linux containers
 
 ### Dashboard
