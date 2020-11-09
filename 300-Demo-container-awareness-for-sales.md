@@ -1,7 +1,7 @@
 # Demo
 - Docker Desktop
 - Visual Code
-- My first docker command + staticws workflow
+- My first docker command + simple Docker staticws workflow
 - Docker Hub
 - My first k8s commands + run staticws
 
@@ -102,12 +102,17 @@ docker image build -t mystaticws .
 ```
 docker container run --name mystaticws -d -p4200:80 mystaticws
 ```
+```
+localhost:4200
+```
 It is very easy to run another container, try:
 
 ```
 docker container run --name mystaticws1 -d -p4201:80 mystaticws
 ```
-  
+```
+localhost:4201
+```  
 ## Docker hub
 Open Docker hub on [https://hub.docker.com/](https://hub.docker.com/)
 
@@ -125,7 +130,7 @@ You will see:
 - Version per OS 
 - Tag 
   
-## My first k8s steps
+## My first k8s steps + run staticws
 Which version?
 ```
 kubectl version
