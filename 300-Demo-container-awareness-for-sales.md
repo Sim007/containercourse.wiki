@@ -143,6 +143,15 @@ Get more help
 ``` 
 kubectl get --help
 ```
+### k8s nodes
+How many nodes to we have and what version (1 node)
+```
+kubectl get nodes
+```
+Description of the nodes
+```
+kubectl describe nodes
+```
 ### Deployment + service
 You can deploy the app + service with:
 ```
