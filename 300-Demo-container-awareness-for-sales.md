@@ -2,6 +2,8 @@
 - Docker Desktop
 - Visual Code
 - My first docker command + staticws workflow
+- Docker Hub
+- My first k8s commands + run staticws
 
 
 ## Docker Desktop (W10)
