@@ -33,7 +33,8 @@ _Images_
 - remote repository 
 
 ## Visual Code
-You can have Docker and k8s CLI in the terminal plane of VS Code.  
+We will use terminal plane for the Docker and k8s CLI (Ctrl-~ + powershell)
+  
 In VS Code there are extensions for lot a things.  
 Usefull extensions:
 - Docker (Microsoft)
