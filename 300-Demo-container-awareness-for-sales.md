@@ -34,7 +34,8 @@ _Images_
 
 ## Visual Code
 We will use terminal plane for the Docker and k8s CLI (Ctrl-~ + powershell)
-  
+
+_Bonus_
 In VS Code there are extensions for lot a things.  
 Usefull extensions:
 - Docker (Microsoft)
