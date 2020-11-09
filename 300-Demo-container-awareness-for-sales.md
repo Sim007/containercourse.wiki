@@ -107,6 +107,24 @@ It is very easy to run another container, try:
 ```
 docker container run --name mystaticws1 -d -p4201:80 mystaticws
 ```
+  
+## Docker hub
+Open Docker hub on [https://hub.docker.com/](https://hub.docker.com/)
+
+Login and browse around:
+- your account
+- your organisation
+
+There is free plan with some conditions.
+You can check your subscription on [https://hub.docker.com/billing/plan](https://hub.docker.com/billing/plan)
+
+You can reach the hello-world image on the DockerHub on internet with: 
+[https://hub.docker.com/_/hello-world/](https://hub.docker.com/_/hello-world/)  
+
+You will see: 
+- Version per OS 
+- Tag 
+  
 ## My first k8s steps
 Which version?
 ```
