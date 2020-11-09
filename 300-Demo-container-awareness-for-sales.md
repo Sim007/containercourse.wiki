@@ -79,9 +79,7 @@ Which parameters can we give for a docker command
 ```
 docker container run --help
 ```
-
-## Docker workflow
-
+  
 ## Simple Docker workflow on Docker
 A simple workflow is build-(share)-run
 
