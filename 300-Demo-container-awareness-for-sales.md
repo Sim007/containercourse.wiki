@@ -82,7 +82,7 @@ docker container run --help
 
 ## Docker workflow
 
-## Simple Docker workflow on Docker (play-with-docker)
+## Simple Docker workflow on Docker
 A simple workflow is build-(share)-run
 
 ### Sources for staticws
@@ -109,5 +109,36 @@ It is very easy to run another container, try:
 ```
 docker container run --name mystaticws1 -d -p4201:80 mystaticws
 ```
-
+## My first k8s steps
+Which version?
+```
+kubectl version
+```
+### Getting help
+```
+kubectl help
+```
+Get more help 
+``` 
+kubectl get --help
+```
+### Deployment + service
+You can deploy the app + service with:
+```
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/staticws/staticws.yaml
+```
+Check if pods are running:
+```
+kubectl get pods
+```
+You will see that there 10 pods are running.
+You also have service loadbalancer. This object will direct your request to a pod.
+```
+kubectl get service -o wide
+```
+You will see on which port you can open staticws 
+You can open staticws with:
+```
+localhost:<port>
+```
 
