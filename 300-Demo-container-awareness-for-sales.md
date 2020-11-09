@@ -6,13 +6,13 @@
 - My first k8s commands + run staticws
 
 
-## Docker Desktop (W10)
+## Docker Desktop (W10 - Hyper-V version)
 
 There is a whale icoon on the task bar
 
 ### Options 
 
-### Settings (Hyper-V mode)
+### Settings
 _settings_  
 - resources
     - file sharing (share on disk)
