@@ -1,4 +1,4 @@
-# Welcome to the containercourse wiki!
+# Welcome to the containercourse demo / diy!
 
 Hi, 
 Always want to try containers?
