@@ -13,6 +13,9 @@ This can take several minutes
 ```
 kubectl apply -f https://raw.githubusercontent.com/cloudnativelabs/kube-router/master/daemonset/kubeadm-kuberouter.yaml
 ```
+## Alternative
+https://kubernetes.io/docs/tutorials/kubernetes-basics/deploy-app/deploy-interactive/ 
+
 ## My first k8s steps
 Which version?
 ```
