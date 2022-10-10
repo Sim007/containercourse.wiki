@@ -18,10 +18,10 @@ docker image build -t mystaticws:2022 .
 ```
 ### run container
 ```
-docker container run --name mystaticws -d -p4200:80 mystaticws
+docker container run --name mystaticws -d -p4200:80 mystaticws:2022
 ```
 It is very easy to run another container, try:
 
 ```
-docker container run --name mystaticws1 -d -p4201:80 mystaticws
+docker container run --name mystaticws1 -d -p4201:80 mystaticws:2022
 ```
