@@ -22,12 +22,12 @@ docker image rm <name>
 ## Docker containers
 List docker running containers
 ```
-docker docker container ls
+docker container ls
 ```
 shorthand: docker ps
 List docker all containers
 ```
-docker docker container ls -a
+docker container ls -a
 ```
 shorthand: docker ps -a
 
