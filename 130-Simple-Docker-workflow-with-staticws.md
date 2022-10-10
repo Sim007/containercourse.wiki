@@ -14,7 +14,7 @@ cd staticws/
 ```
 ### build the container image
 ```
-docker image build -t mystaticws .
+docker image build -t mystaticws:2022 .
 ```
 ### run container
 ```
