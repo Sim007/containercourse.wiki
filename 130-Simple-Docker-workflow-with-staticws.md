@@ -16,6 +16,10 @@ cd staticws/
 ```
 docker image build -t mystaticws:2022 .
 ```
+### buildx the container image (alternative with buildx)
+```
+docker buildx build -t mystaticws:2022 .
+```
 ### run container
 ```
 docker container run --name mystaticws -d -p4200:80 mystaticws:2022
