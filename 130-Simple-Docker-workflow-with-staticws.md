@@ -22,10 +22,20 @@ docker buildx build -t mystaticws:2022 .
 ```
 ### run container
 ```
-docker container run --name mystaticws -d -p4200:80 mystaticws:2022
+docker container run --name mystaticws -d -p 4200:80 mystaticws:2022
 ```
 It is very easy to run another container, try:
 
 ```
-docker container run --name mystaticws1 -d -p4201:80 mystaticws:2022
+docker container run --name mystaticws1 -d -p 4201:80 mystaticws:2022
+```
+### show result in Play with Docker
+```
+open port (button) 4200 or 4201
+```
+### show result in browser (Docker Desktop)
+```
+open browser
+localhost:4200
+localhost:4201
 ```
