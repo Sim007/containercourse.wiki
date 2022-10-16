@@ -61,7 +61,7 @@ kubectl get pods
 Suppose you like to update to new version.  
 _Deploy version nginx 1.22-alpine_
 ```
-kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml-1.22-alpine
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml
 ```
 Check if the pods are running:
 ```
