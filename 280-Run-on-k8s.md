@@ -31,7 +31,7 @@ metadata:
   labels:
     app: nginx
 spec:
-  replicas: 3
+  replicas: 2
   selector:
     matchLabels:
       app: nginx
@@ -42,14 +42,14 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:1.18.0
+        image: nginx:1.21.0-alpine
         ports:
         - containerPort: 80
 ```
 
 Copy of yaml: [https://github.com/Sim007/containercourse/blob/main/examples/nginx/nginx.yaml](https://github.com/Sim007/containercourse/blob/main/examples/nginx/nginx.yaml)
 
-_Deploy version nginx 1.18.0_
+_Deploy version nginx 1.21.0-alpine_
 ```
 kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml
 ```
@@ -59,9 +59,9 @@ kubectl get pods
 ```
   
 Suppose you like to update to new version.  
-_Deploy version nginx 1.19.3_
+_Deploy version nginx 1.22-alpine_
 ```
-kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml-1.19.3
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx.yaml-1.22-alpine
 ```
 Check if the pods are running:
 ```
