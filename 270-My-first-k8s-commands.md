@@ -111,7 +111,8 @@ Check the pods:
 ```
 kubectl get pods
 ```
-What do you see? perhaps over 1 minute?  
+What do you see? perhaps over 1 minute?
+Tip: to get the prompt back: give ctrl-C 
 
 You can not delete a pod this way because you gave k8s a declarative deployment yaml. If want to change a number of pods you have to change the deployment yaml.
 
