@@ -56,6 +56,10 @@ Which namespace?
 ```
 kubectl config view --minify | grep namespace:
 ```
+Making use of view command
+```
+kubectl config view
+```
 If not correct namespace
 ```
 kubectl get namespaces
