@@ -57,8 +57,20 @@ Check if the pods are running:
 ```
 kubectl get pods
 ```
-The pods are running, you can access the pods with:
+You want to check if you can access nginx pod.
+We do this on CLI with curl command <IP> adress, directly to pod. 
+As we have see this not handy, because pods come and go with new IP adresses.
+We only do this to check if the pod is running.
 ```
+# Find IP of the pod
+kubectl get pod -o wide
+# curl IP adress of pod
+curl <IP>
+# you will see html code of the homepage of nginx
+```
+Runnning pods, you can access the pod within:
+```
+kubectl get pods
 kubectl exec -it <podname> -- sh
 ```
 You are in the container and give linux commands and check nginx
