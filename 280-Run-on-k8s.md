@@ -99,9 +99,13 @@ You also have service loadbalancer. This object will direct your request to a po
 kubectl get service -o wide
 ```
 You will see on which port you can open staticws 
-You can open staticws with:
+You can open staticws with on k8s cluster on localhost:
 ```
 localhost:<port>
+```
+You can see staticws is running with LB
+```
+curl <ClusterIP>
 ```
 
 ## 4) Multi application: Azure vote application
