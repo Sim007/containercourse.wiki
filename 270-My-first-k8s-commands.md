@@ -78,7 +78,7 @@ kubectl describe nodes
 ### A deployment
 Deploy an example from a deployment yaml from github:
 ```
-kubectl apply -f https://raw.githubusercontent.com/Sim007/staticws/master/Staticws.yaml
+kubectl apply -f https://raw.githubusercontent.com/Sim007/staticws/master/Staticws2022.yaml
 ```
 Check your deployment
 ```
