@@ -14,7 +14,16 @@ This can take several minutes
 kubectl apply -f https://raw.githubusercontent.com/cloudnativelabs/kube-router/master/daemonset/kubeadm-kuberouter.yaml
 ```
 ## Alternative
+Doing k8s on interactive tutorial of kubernetes.io
+```
 https://kubernetes.io/docs/tutorials/kubernetes-basics/deploy-app/deploy-interactive/ 
+
+Click to connect
+Click start
+Wait untill environment is ready
+Make full screen (icon right above)
+```
+
 
 ## My first k8s steps
 Which version?
