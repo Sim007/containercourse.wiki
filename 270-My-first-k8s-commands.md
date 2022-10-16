@@ -105,7 +105,7 @@ kubectl describe pod <podname>
 ### Delete a pod
 Suppose you want to delete a pod. You know the command kubectl delete pod:
 ```
-kubectl delete pod <name>
+kubectl delete pod <podname>
 ```
 Check the pods:
 ```
