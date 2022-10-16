@@ -57,17 +57,37 @@ Check if the pods are running:
 ```
 kubectl get pods
 ```
+The pods are running, you can access the pods with:
+```
+kubectl exec -it <podname> -- sh
+```
+You are in the container and give linux commands and check nginx
+```
+ls
+ls -la
+
+cat /usr/share/nginx/html/index.html
+
+```
+
+# home directory of ngnix
+cd 
+
+
   
 Suppose you like to update to new version.  
 _Deploy version nginx 1.22-alpine_
 ```
-kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx-1.22-alpine.yaml
+kubectl apply -f https://raw.githubusercontent.com/Sim007/containercourse/main/examples/nginx/nginx:1.22-alpine.yaml
 ```
 Check if the pods are running:
 ```
 kubectl get pods
 ```
-  
+
+Note:
+The workflow is changing the file in git. For the demo / DIY it is easier to apply a new file with the same deployment object. In this case ngnix-deployment. 
+
 See also : [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
 
 ## 3) Deployment and Service with staticws
